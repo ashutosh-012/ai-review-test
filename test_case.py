@@ -11,3 +11,4 @@ def calculate_things(a, b, c, d, e, f):
                 total = total + (i * j * k)
                 
     return total
+    #test_case
